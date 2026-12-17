@@ -6,7 +6,7 @@ val scala3 = "3.9.0"
 
 val ironVersion = "3.4.1"
 
-val tapirVersion = "1.14.2"
+val tapirVersion = "1.14.4"
 
 val laminarVersion = "17.2.1"
 
