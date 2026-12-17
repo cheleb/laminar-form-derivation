@@ -1,6 +1,6 @@
 #!/usr/bin/env -S scala-cli -S 3
 
-//> using scala "3.8.4"
+//> using scala "3.10.1"
 //> using dep "com.lihaoyi::os-lib:0.11.8"
 
 import os.*
